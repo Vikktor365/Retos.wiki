@@ -1,0 +1,1 @@
+Proyecto de retos semanales de la comunidad [MoureDev](https://moure.dev/) para practicar lógica de programación.
